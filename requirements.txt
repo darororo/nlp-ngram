@@ -1,0 +1,15 @@
+# Requirements for N-gram Language Model Text Generation Project
+# I5GIC - Natural Language Processing
+
+# No external dependencies required!
+# The project uses only Python standard library:
+# - re (regular expressions)
+# - random (text generation)
+# - collections (defaultdict, Counter)
+# - math (perplexity calculation)
+
+# Optional: If you want to create visualizations
+matplotlib>=3.5.0
+
+# Optional: For better text processing (not required for this project)
+# numpy>=1.21.0
