@@ -329,7 +329,7 @@ def generate_text(model, num_words=50, seed_text=None):
     generated = list(context) if seed_text else []
     
     for _ in range(num_words):
-        context_tuple = tuple(context[-(model.n-1):])
+        context_tuple: tuple[Unknown, ...] = tuple(context[-(model.n-1):])
         
         # Get probability distribution for next word
         if context_tuple in model.ngrams:
@@ -436,7 +436,8 @@ def main():
         "the british",
         "the boers", 
         "battle of",
-        "the regiment"
+        "the regiment",
+        "book"
     ]
     
     print("\n--- LM1: Backoff Model Generated Text ---")
