@@ -2,11 +2,13 @@ import re
 import random
 from collections import defaultdict, Counter
 import math
+from pathlib import Path
 # import matplotlib.pyplot as plt
 
 # ============================================================================
 # PART 1: DATA COLLECTION AND PREPROCESSING
 # ============================================================================
+# ROOT_DIR: Path = Path.cwd().parent
 
 def load_corpus(filepath='corpus.txt'):
     """
